@@ -1,4 +1,4 @@
-<?xml version = "1.0" encoding = "UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <Application xmlns="http://microsoft.com"
              xmlns:x="http://microsoft.com"
              x:Class="MyMauiApp.App">
