@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://microsoft.com"
+             xmlns:x="http://microsoft.com"
+             x:Class="MyMauiApp.MainPage"
+             BackgroundColor="White">
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+        
+        <Label Text="Termux + GitHub Actions"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="Black"
+               HorizontalOptions="Center" />
+
+        <Label x:Name="CounterLabel"
+               Text="当前点击次数：0"
+               FontSize="18"
+               TextColor="DarkGray"
+               HorizontalOptions="Center" />
+
+        <Button Text="点我测试交互"
+                Clicked="OnCounterClicked"
+                BackgroundColor="#512BD4"
+                TextColor="White"
+                HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
